@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files and local data
+storage/knowledge/indexes/
+storage/knowledge/text/
+storage/exports/
+
+# OS
+.DS_Store
+Thumbs.db
